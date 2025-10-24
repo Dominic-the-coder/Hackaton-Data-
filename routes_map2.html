@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_4a8a2ac8a3c41bf4f14242fe8c976c5e {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_4a8a2ac8a3c41bf4f14242fe8c976c5e" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_4a8a2ac8a3c41bf4f14242fe8c976c5e = L.map(
+                "map_4a8a2ac8a3c41bf4f14242fe8c976c5e",
+                {
+                    center: [3.27292105623561, 101.94747491212696],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0ec7ef1599d080e12f2d7f3d6c901f39 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_0ec7ef1599d080e12f2d7f3d6c901f39.addTo(map_4a8a2ac8a3c41bf4f14242fe8c976c5e);
+        
+    
+            var feature_group_6eb18f8367e9169778a431aaad03a335 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var poly_line_a67f4716c1d263278b0216305e532016 = L.polyline(
+                [[5.43413333333333, 100.594866666667], [5.4326, 100.59585], [5.42738333333333, 100.598033333333], [5.4231, 100.597566666667], [5.42031666666667, 100.5939], [5.41855, 100.590383333333], [5.41791666666667, 100.589], [5.41671666666667, 100.5863], [5.41826666666667, 100.58505], [5.4199, 100.584366666667], [5.42378333333333, 100.582766666667], [5.42783333333333, 100.581116666667], [5.43021666666667, 100.579266666667], [5.43081666666667, 100.578516666667], [5.43133333333333, 100.577533333333], [5.43165, 100.5763], [5.43203333333333, 100.571], [5.43236666666667, 100.569716666667], [5.43315, 100.568366666667], [5.43415, 100.567383333333], [5.4363, 100.5663], [5.43878333333333, 100.565233333333], [5.44235, 100.56285], [5.4409, 100.560616666667], [5.43818333333333, 100.5574], [5.43588333333333, 100.554716666667], [5.43296666666667, 100.551216666667], [5.43208333333333, 100.5502], [5.42931666666667, 100.5478], [5.42641666666667, 100.54535], [5.4227, 100.541833333333], [5.42153333333333, 100.540033333333], [5.41986666666667, 100.536783333333], [5.41773333333333, 100.53275], [5.41688333333333, 100.531083333333], [5.41651666666667, 100.5291], [5.416, 100.524083333333], [5.41556666666667, 100.517983333333], [5.41513333333333, 100.512116666667], [5.41376666666667, 100.506483333333], [5.41123333333333, 100.501483333333], [5.40916666666667, 100.495866666667], [5.40763333333333, 100.490233333333], [5.40598333333333, 100.485033333333], [5.40405, 100.4799], [5.40351666666667, 100.478066666667], [5.40288333333333, 100.47355], [5.40216666666667, 100.468016666667], [5.40171666666667, 100.46345], [5.40175, 100.45805], [5.40181666666667, 100.452916666667], [5.40175, 100.447816666667], [5.40155, 100.44245], [5.40101666666667, 100.436933333333], [5.40016666666667, 100.431766666667], [5.39936666666667, 100.4274], [5.39841666666667, 100.4254], [5.39785, 100.422933333333], [5.39651666666667, 100.417966666667], [5.3967, 100.41625], [5.39776666666667, 100.413233333333], [5.39911666666667, 100.408433333333], [5.39988333333333, 100.402816666667], [5.40085, 100.398566666667], [5.40386666666667, 100.39455], [5.40545, 100.39075], [5.40555, 100.389533333333], [5.40548333333333, 100.384583333333], [5.40543333333333, 100.379816666667], [5.40541666666667, 100.376133333333], [5.40563333333333, 100.374983333333], [5.4068, 100.370966666667], [5.41001666666667, 100.370816666667]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(feature_group_6eb18f8367e9169778a431aaad03a335);
+        
+    
+            poly_line_a67f4716c1d263278b0216305e532016.bindTooltip(
+                `<div>
+                     Fleet ABA 0048 Trip 1: 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_6357a180502dc8bb10c8eb4a0153b18d = L.polyline(
+                [[5.40543333333333, 100.379816666667], [5.40541666666667, 100.376133333333], [5.40563333333333, 100.374983333333], [5.4068, 100.370966666667], [5.41001666666667, 100.370816666667], [5.41001666666667, 100.370816666667], [5.41235, 100.371566666667], [5.4144, 100.3725], [5.41701666666667, 100.37365], [5.42003333333333, 100.375016666667], [5.41958333333333, 100.377316666667], [5.41901666666667, 100.380133333333], [5.41783333333333, 100.380166666667], [5.41533333333333, 100.37935], [5.41358333333333, 100.37885], [5.41066666666667, 100.378033333333], [5.4083, 100.377766666667], [5.407, 100.3774], [5.40596666666667, 100.376433333333]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(feature_group_6eb18f8367e9169778a431aaad03a335);
+        
+    
+            poly_line_6357a180502dc8bb10c8eb4a0153b18d.bindTooltip(
+                `<div>
+                     Fleet ABA 0048 Trip 2: 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_5e30626933ce1cfbaa39b8da9112c969 = L.polyline(
+                [[5.41358333333333, 100.37885], [5.41066666666667, 100.378033333333], [5.4083, 100.377766666667], [5.407, 100.3774], [5.40596666666667, 100.376433333333], [5.40596666666667, 100.376433333333], [5.40556666666667, 100.379033333333], [5.40571666666667, 100.380316666667], [5.40591666666667, 100.382133333333], [5.40566666666667, 100.383483333333], [5.40571666666667, 100.387033333333], [5.40555, 100.391], [5.40431666666667, 100.394183333333], [5.40303333333333, 100.3957], [5.4007, 100.3993], [5.39993333333333, 100.403766666667], [5.39918333333333, 100.408783333333], [5.39778333333333, 100.4135], [5.39666666666667, 100.41745], [5.3968, 100.419116666667], [5.39776666666667, 100.421933333333], [5.3985, 100.424233333333], [5.39941666666667, 100.426966666667], [5.4003, 100.431716666667], [5.4011, 100.4368], [5.40171666666667, 100.440583333333], [5.40168333333333, 100.441916666667], [5.40186666666667, 100.447116666667], [5.40195, 100.452233333333], [5.40185, 100.4578], [5.40181666666667, 100.463533333333], [5.40248333333333, 100.469633333333], [5.40325, 100.475533333333], [5.40408333333333, 100.479733333333], [5.40473333333333, 100.4814], [5.40668333333333, 100.48665], [5.4082, 100.491833333333], [5.40998333333333, 100.4982], [5.41258333333333, 100.50385], [5.4147, 100.50885], [5.41493333333333, 100.509816666667], [5.41541666666667, 100.514566666667], [5.41581666666667, 100.5202], [5.41621666666667, 100.525766666667], [5.4171, 100.530283333333], [5.41845, 100.53375], [5.4205, 100.537766666667], [5.42198333333333, 100.540566666667], [5.4229, 100.5419], [5.42416666666667, 100.543283333333], [5.42638333333333, 100.545183333333], [5.43058333333333, 100.548766666667], [5.43338333333333, 100.55155], [5.43545, 100.554066666667], [5.43835, 100.557516666667], [5.44148333333333, 100.561233333333], [5.44216666666667, 100.562033333333], [5.44023333333333, 100.564533333333], [5.4394, 100.565116666667], [5.4368, 100.5663], [5.43426666666667, 100.56755], [5.43351666666667, 100.5682], [5.43256666666667, 100.5697], [5.43223333333333, 100.570666666667], [5.43206666666667, 100.5724], [5.43181666666667, 100.57595], [5.43151666666667, 100.577483333333], [5.42966666666667, 100.580083333333], [5.42791666666667, 100.581266666667], [5.42565, 100.58225], [5.42626666666667, 100.584216666667], [5.4274, 100.587333333333], [5.42828333333333, 100.589316666667], [5.42956666666667, 100.59145], [5.43173333333333, 100.594266666667], [5.42668333333333, 100.59795], [5.42311666666667, 100.597633333333], [5.42156666666667, 100.598383333333], [5.41953333333333, 100.596866666667], [5.41776666666667, 100.59515], [5.41841666666667, 100.596133333333], [5.42038333333333, 100.597033333333], [5.41856666666667, 100.596566666667], [5.41763333333333, 100.59505], [5.41465, 100.596466666667], [5.41023333333333, 100.594916666667], [5.40876666666667, 100.59105], [5.4061, 100.590533333333], [5.40181666666667, 100.590283333333], [5.40113333333333, 100.591233333333], [5.40106666666667, 100.593733333333], [5.40125, 100.590166666667], [5.40461666666667, 100.5905], [5.40846666666667, 100.5903]],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "purple", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(feature_group_6eb18f8367e9169778a431aaad03a335);
+        
+    
+            poly_line_5e30626933ce1cfbaa39b8da9112c969.bindTooltip(
+                `<div>
+                     Fleet ABA 0048 Trip 3: 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_cc9df9659f8e74ea48f23092e69f110b = L.polyline(
+                [[5.40113333333333, 100.591233333333], [5.40106666666667, 100.593733333333], [5.40125, 100.590166666667], [5.40461666666667, 100.5905], [5.40846666666667, 100.5903], [5.40846666666667, 100.5903], [5.40896666666667, 100.5918], [5.40933333333333, 100.593883333333], [5.4136, 100.596433333333], [5.41716666666667, 100.595166666667]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(feature_group_6eb18f8367e9169778a431aaad03a335);
+        
+    
+            poly_line_cc9df9659f8e74ea48f23092e69f110b.bindTooltip(
+                `<div>
+                     Fleet ABA 0048 Trip 4: 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_22473963126dbbb4dea06ebc41a2840d = L.polyline(
+                [[5.40846666666667, 100.5903], [5.40896666666667, 100.5918], [5.40933333333333, 100.593883333333], [5.4136, 100.596433333333], [5.41716666666667, 100.595166666667], [5.41716666666667, 100.595166666667], [5.41858333333333, 100.59635], [5.42021666666667, 100.596933333333], [5.42258333333333, 100.597716666667], [5.42375, 100.59745]],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "darkred", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(feature_group_6eb18f8367e9169778a431aaad03a335);
+        
+    
+            poly_line_22473963126dbbb4dea06ebc41a2840d.bindTooltip(
+                `<div>
+                     Fleet ABA 0048 Trip 5: 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_6eb18f8367e9169778a431aaad03a335.addTo(map_4a8a2ac8a3c41bf4f14242fe8c976c5e);
+        
+    
+            var feature_group_afb0b4a761b1d3e63ad3c68b4cc4048c = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var poly_line_8fb2fefac395bf2ccd69e7abe5944394 = L.polyline(
+                [[5.434045, 100.594755], [5.432366, 100.596016], [5.430234, 100.598459], [5.422675, 100.597822], [5.416482, 100.585803], [5.429722, 100.579839], [5.431465, 100.577246], [5.433023, 100.568556], [5.442345, 100.562919], [5.432265, 100.550395], [5.422394, 100.541443], [5.416921, 100.530965], [5.415987, 100.524084], [5.414606, 100.50901], [5.410094, 100.498871], [5.403301, 100.476844], [5.401753, 100.464477], [5.401551, 100.439894], [5.396562, 100.418244], [5.398337, 100.41167], [5.400362, 100.399885], [5.40552, 100.390524], [5.40548, 100.375838], [5.4071, 100.369771], [5.410016, 100.370819]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": "5, 10", "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(feature_group_afb0b4a761b1d3e63ad3c68b4cc4048c);
+        
+    
+            poly_line_8fb2fefac395bf2ccd69e7abe5944394.bindTooltip(
+                `<div>
+                     Optimized Fleet ABA 0048 Trip 1: 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_121d906d9944b9420c16e9aaed834751 = L.polyline(
+                [[5.40546, 100.379816], [5.405495, 100.375722], [5.4071, 100.369771], [5.412529, 100.371679], [5.420077, 100.375027], [5.420077, 100.375027], [5.418908, 100.380527], [5.414475, 100.379077], [5.410704, 100.378033], [5.407437, 100.377596], [5.407066, 100.377444], [5.406099, 100.376473], [5.405967, 100.376435]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": "5, 10", "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(feature_group_afb0b4a761b1d3e63ad3c68b4cc4048c);
+        
+    
+            poly_line_121d906d9944b9420c16e9aaed834751.bindTooltip(
+                `<div>
+                     Optimized Fleet ABA 0048 Trip 2: 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_8c2b80c23c8516649e74b82c742cf9c8 = L.polyline(
+                [[5.413586, 100.378839], [5.406099, 100.376473], [5.405618, 100.390522], [5.400657, 100.39939], [5.397508, 100.414293], [5.396743, 100.419016], [5.399493, 100.427357], [5.401639, 100.43994], [5.401847, 100.464464], [5.403552, 100.477788], [5.410167, 100.498843], [5.414694, 100.509007], [5.416949, 100.530373], [5.421956, 100.540584], [5.432405, 100.550336], [5.442751, 100.562765], [5.433128, 100.568639], [5.431587, 100.577266], [5.428997, 100.580552], [5.408743, 100.588697], [5.408808, 100.59026], [5.40847, 100.590338]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": "5, 10", "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(feature_group_afb0b4a761b1d3e63ad3c68b4cc4048c);
+        
+    
+            poly_line_8c2b80c23c8516649e74b82c742cf9c8.bindTooltip(
+                `<div>
+                     Optimized Fleet ABA 0048 Trip 3: 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_19db7b9cf20ef943e1780c64e614985d = L.polyline(
+                [[5.401133, 100.591233], [5.400976, 100.592819], [5.400884, 100.592867], [5.401122, 100.590829], [5.401264, 100.590068], [5.404151, 100.590415], [5.406034, 100.590467], [5.408106, 100.590286], [5.408808, 100.59026], [5.40847, 100.590338], [5.405768, 100.590544], [5.403305, 100.590475], [5.401857, 100.590254], [5.401249, 100.590153], [5.406034, 100.590467], [5.408106, 100.590286], [5.408808, 100.59026], [5.40888, 100.590995], [5.409223, 100.593609], [5.40966, 100.594362], [5.410179, 100.594808], [5.413232, 100.596318], [5.413847, 100.596476], [5.414856, 100.596338], [5.417165, 100.595163]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": "5, 10", "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(feature_group_afb0b4a761b1d3e63ad3c68b4cc4048c);
+        
+    
+            poly_line_19db7b9cf20ef943e1780c64e614985d.bindTooltip(
+                `<div>
+                     Optimized Fleet ABA 0048 Trip 4: 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_17b3949a59f58dc8d78dad0200975ed8 = L.polyline(
+                [[5.40847, 100.590338], [5.405768, 100.590544], [5.403305, 100.590475], [5.401857, 100.590254], [5.401249, 100.590153], [5.406034, 100.590467], [5.408106, 100.590286], [5.408808, 100.59026], [5.40888, 100.590995], [5.409223, 100.593609], [5.40966, 100.594362], [5.410179, 100.594808], [5.413232, 100.596318], [5.413847, 100.596476], [5.414856, 100.596338], [5.417165, 100.595163], [5.420202, 100.593573], [5.422616, 100.597534], [5.422927, 100.597635], [5.423751, 100.597456]],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": "5, 10", "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(feature_group_afb0b4a761b1d3e63ad3c68b4cc4048c);
+        
+    
+            poly_line_17b3949a59f58dc8d78dad0200975ed8.bindTooltip(
+                `<div>
+                     Optimized Fleet ABA 0048 Trip 5: 
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_afb0b4a761b1d3e63ad3c68b4cc4048c.addTo(map_4a8a2ac8a3c41bf4f14242fe8c976c5e);
+        
+    
+            var layer_control_cd654df578d50137efe50ae14499f491_layers = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_0ec7ef1599d080e12f2d7f3d6c901f39,
+                },
+                overlays :  {
+                    "Fleet ABA 0048, 229 trips" : feature_group_6eb18f8367e9169778a431aaad03a335,
+                    "Fleet ABA 0048 optimized route" : feature_group_afb0b4a761b1d3e63ad3c68b4cc4048c,
+                },
+            };
+            let layer_control_cd654df578d50137efe50ae14499f491 = L.control.layers(
+                layer_control_cd654df578d50137efe50ae14499f491_layers.base_layers,
+                layer_control_cd654df578d50137efe50ae14499f491_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_4a8a2ac8a3c41bf4f14242fe8c976c5e);
+
+        
+</script>
+</html>
